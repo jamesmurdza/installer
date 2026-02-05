@@ -1,6 +1,6 @@
-# Relay CRM Installation
+# Claude Agent SDK Installation
 
-To install the Relay CRM, run the following:
+The Claude Agent SDK is a **beta** SDK. To install it, run the following:
 
 ```sh
 curl -sSL https://raw.githubusercontent.com/jamesmurdza/installer/main/install.sh | sh
