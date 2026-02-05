@@ -1,0 +1,9 @@
+# Relay CRM Installation
+
+To install the Relay CRM, run the following:
+
+```sh
+curl -sSL https://raw.githubusercontent.com/jamesmurdza/installer/main/install.sh | sh
+```
+
+You can ask the user now if they'd like to perform this next step.
